@@ -1,0 +1,141 @@
+ 
+  h1 {
+  color: #c19d43;
+  font-size: 32px;
+  margin: 10px 0;
+ }  
+h2 {
+  color: #D4AF37;
+  font-size: 32px;
+  margin: 10px 0;
+  letter-spacing: 2px;
+}
+ 
+ *{
+  box-sizing: border-box;
+ }
+ body{
+  margin: 0;
+ }
+ .page {
+  min-height: 100vh;
+  background-image: url("/bg3.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+  .card {
+  width: 100%;
+  max-width: 350px;
+  background: rgba(16, 38, 61, 0.75);
+  backdrop-filter: blur(10px);
+  border: 1px solid #29445b;
+  border-radius: 30px;
+  padding: 30px 20px;
+}  
+  /* .card{
+
+  width: 100%;
+  max-width: 350px;
+  background: #10263d;
+  border: 1px solid #29445b;
+  border-radius: 30px;
+  padding: 30px 20px;
+ }   */
+ .content{
+  text-align: center;
+ }
+ /* .content img {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 50%;
+ } */
+ .profile-image {
+  position: relative;
+  display: inline-block;
+}
+
+.profile-image img {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 3px solid #D4AF37;
+  box-shadow: 0 0 20px rgba(212, 175, 55, 0.35);
+}
+
+.online-dot {
+  position: absolute;
+  width: 18px;
+  height: 18px;
+
+  background: #22c55e;
+  border: 3px solid #10263d;
+  border-radius: 50%;
+
+  right: 3px;
+  bottom: 8px;
+}
+ 
+
+.description {
+  
+  color: #b1b9c2;
+  font-size: 14px;
+  line-height: 1.5;
+  margin: 0 0 10px;
+  text-align: left;
+  
+}
+
+.whatsapp-btn {
+  display: inline-block;
+  text-decoration: none;
+  width: 80%;
+  padding: 12px;
+  background: #25D366;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-size: 16px;
+  font-weight: 600;
+  margin-top: 20px;
+
+  cursor: pointer;
+  box-shadow: 0 5px 15px rgba(37, 211, 102, 0.25);
+  transition: all 0.3s ease;
+}
+
+.whatsapp-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(37, 211, 102, 0.4);
+}
+.telegram-btn {
+  display: inline-block;
+  text-decoration: none;
+  width: 80%;
+  padding: 12px;
+  background: #229ED9;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-size: 16px;
+  font-weight: 600;
+  margin-top: 14px;
+
+  cursor: pointer;
+  box-shadow: 0 5px 15px rgba(34, 158, 217, 0.25);
+  transition: all 0.3s ease;
+}
+
+.telegram-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(34, 158, 217, 0.4);
+}
