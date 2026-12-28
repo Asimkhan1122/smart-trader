@@ -1,4 +1,4 @@
-
+import TelegramButton from "@/components/TelegramButton";
 export default function Home() {
   return (
     <main className="page">
@@ -19,11 +19,9 @@ export default function Home() {
 
           <h1>Smart Trader</h1>
           <p className="description">
-            Master Dimensional Trading - Our exclusive inventiin for every makret: Crypto, binary and forex.
-          </p>
-          <p className="description">
-            Join Us for interactive learning- Real trades , live feedback and market insights
-          </p>
+            Learn, connect and grow with a community focused on market knowledge, analysis and financial education. Join us for discussions, learning resources and valuable insights.
+           </p>
+          
           <a
             href="https://wa.me/923085909450"
             className="whatsapp-btn"
@@ -33,17 +31,10 @@ export default function Home() {
             Join WhatsApp
           </a>
 
-          {/* <button className="whatsapp-btn">Join WhatsApp</button> */}
+          <TelegramButton />
 
-   <a
-  href="https://t.me/Dasimkhan"
-  className="telegram-btn"
-  target="_blank"
-  rel="noopener noreferrer"
->
-  Join Telegram
-</a>
-     </div>
+          
+        </div>
       </div>
     </main>
   );
